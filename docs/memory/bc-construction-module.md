@@ -11,7 +11,7 @@ The user (independent ISV) is building a **Construction Management** module for 
 
 Key decisions (made 2026-06-29):
 - **Scope:** general/international construction (NOT Balkan-specific norms/situations for now).
-- **Distribution:** built to **AppSource standards** but shipped in the **PTE object ID range (60000–63999)**.
+- **Distribution:** built to **AppSource standards** but shipped in the **PTE object ID range (60000–60999)**.
 - **Foundation:** build **on standard BC Projects (Jobs)** — extend, don't reinvent; may adapt concepts from Dynamics 365 Project Operations (validate via web first).
 - **Affix/prefix:** `CONS`. Publisher placeholder `dmom` (must set before build). **BC version CONFIRMED 28.2** (app.json `application 28.2.0.0`, `platform 28.0.0.0`, `runtime 17.0`) — dev container `bcconstr28` builds BC 28.2 (the earlier "BC 27 / runtime 15" was an unconfirmed placeholder).
 - **Methodology:** uses [[nav2bc-reimplementation]] sibling `bc-greenfield-template` feature workflow + `bc-customer-project-template` shared AL conventions/object-type guides/ruleset.

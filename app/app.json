@@ -16,7 +16,7 @@
   "idRanges": [
     {
       "from": 60000,
-      "to": 63999
+      "to": 60999
     }
   ],
   "dependencies": [],
